@@ -19,3 +19,5 @@ on show   nothing yet. we show it when it is real.
 </picture>
 
 <p align="center"><a href="https://steeric.com">steeric.com</a> · Karachi, Pakistan</p>
+
+<p align="center"><a href="https://www.linkedin.com/company/steeric/">LinkedIn</a> · <a href="https://x.com/steeric">X</a> · <a href="https://www.instagram.com/steeric_official/">Instagram</a> · <a href="https://www.facebook.com/steericofficial">Facebook</a></p>
